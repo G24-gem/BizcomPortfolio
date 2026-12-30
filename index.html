@@ -1,0 +1,1170 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gem Akinbo — Backend Developer &amp; Software Engineer</title>
+    <meta
+      name="description"
+      content="Personal CV and portfolio website of Gem Akinbo — Computer Science undergraduate at FUTA, backend developer, and builder of MapsByFUTA."
+    />
+    <meta property="og:title" content="Gem Akinbo — Backend Developer &amp; Software Engineer" />
+    <meta
+      property="og:description"
+      content="Backend Developer and Computer Science undergraduate at the Federal University of Technology, Akure, with 5+ years of hands-on software development experience."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#fafafa" />
+
+    <!-- Google Fonts: Bricolage Grotesque (Display), Plus Jakarta Sans (Body), JetBrains Mono (Tabular Meta) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Apply saved theme before paint to prevent flash -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('portfolio-theme');
+          var prefersDark =
+            window.matchMedia &&
+            window.matchMedia('(prefers-color-scheme: dark)').matches;
+          var theme = saved || (prefersDark ? 'dark' : 'light');
+          document.documentElement.setAttribute('data-theme', theme);
+        } catch (e) {}
+      })();
+    </script>
+
+    <link rel="stylesheet" href="./css/style.css" />
+    <script src="./js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Clean 3-Zone Top Bar -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#home" class="brand-wordmark">Gem Akinbo</a>
+
+        <nav class="site-nav" aria-label="Primary navigation">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#skills" class="nav-link">Skills</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#gallery" class="nav-link">Gallery</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#contact" class="btn btn-primary btn-sm header-cta">Get in Touch</a>
+          <button
+            type="button"
+            class="menu-toggle"
+            id="menuToggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+            aria-controls="mobileDrawer"
+          >
+            <span class="menu-bar"></span>
+            <span class="menu-bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#skills" class="mobile-nav-link">Skills</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
+        <a href="#gallery" class="mobile-nav-link">Gallery</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <button type="button" class="btn btn-outline btn-full theme-toggle-btn">
+          <span class="theme-icon" aria-hidden="true"></span>
+          <span class="theme-label">Switch Theme</span>
+        </button>
+        <a
+          href="./assets/aistudio/Gem_Akinbo_CV__2__88bd92ef.pdf"
+          download="Gem_Akinbo_CV.pdf"
+          class="btn btn-outline btn-full"
+        >
+          Download CV (PDF)
+        </a>
+        <a href="#contact" class="btn btn-primary btn-full mobile-cta">Get in Touch</a>
+      </div>
+    </div>
+    <div class="drawer-backdrop" id="drawerBackdrop" aria-hidden="true"></div>
+
+    <main id="main-content">
+      <!-- HERO SECTION (First uploaded image as home image) -->
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <p class="eyebrow">
+                <span>Backend Developer</span>
+                <span aria-hidden="true">·</span>
+                <span>Software Engineer</span>
+              </p>
+
+              <h1 id="hero-title" class="hero-title">
+                Building useful APIs, data systems, and real-world software.
+              </h1>
+
+              <p class="hero-lead">
+                I’m <strong>Gem Akinbo</strong>, a Computer Science undergraduate at the Federal
+                University of Technology, Akure (FUTA) with 5+ years of hands-on software
+                development experience—building APIs, database-backed products like
+                <a
+                  href="https://mapsbyfuta.xyz"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-link"
+                  >MapsByFUTA</a
+                >, and real-time web applications.
+              </p>
+
+              <div class="hero-actions">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a
+                  href="./assets/aistudio/Gem_Akinbo_CV__2__88bd92ef.pdf"
+                  download="Gem_Akinbo_CV.pdf"
+                  class="btn btn-outline"
+                >
+                  Download CV (PDF)
+                </a>
+                <button
+                  type="button"
+                  class="btn btn-ghost theme-toggle-btn"
+                  id="themeToggle"
+                  aria-label="Toggle color theme"
+                >
+                  <span class="theme-icon" aria-hidden="true"></span>
+                  <span class="theme-label">Dark Mode</span>
+                </button>
+              </div>
+
+              <div class="hero-meta">
+                <span>Lagos, Nigeria</span>
+                <span aria-hidden="true">·</span>
+                <span>B.Sc. Computer Science, FUTA</span>
+                <span aria-hidden="true">·</span>
+                <a href="mailto:gemakinbo68@gmail.com" class="inline-link">
+                  gemakinbo68@gmail.com
+                </a>
+              </div>
+            </div>
+
+            <figure class="hero-media">
+              <div class="portrait-frame hero-portrait">
+                <img
+                  src="./assets/aistudio/Screenshot_20261230_091718_Gallery_f2e2563b.jpg"
+                  alt="Gem Akinbo wearing a blue denim overshirt and holding a royal blue academic gown outdoors"
+                  class="photo-crop crop-hero"
+                  width="720"
+                  height="1045"
+                  loading="eager"
+                />
+              </div>
+              <figcaption class="hero-caption">
+                <span>Matriculation Day Portrait</span>
+                <span aria-hidden="true">·</span>
+                <button type="button" class="text-btn open-lightbox-trigger" data-photo-index="0">
+                  View full photo
+                </button>
+              </figcaption>
+            </figure>
+          </div>
+
+          <!-- Key Snapshot Metrics Row (Grounded in CV) -->
+          <div class="facts-strip" aria-label="Portfolio highlights">
+            <div class="fact-item">
+              <span class="fact-number">5+</span>
+              <span class="fact-label">Years Hands-on Coding</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-number">04</span>
+              <span class="fact-label">Featured Projects Built</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-number">08</span>
+              <span class="fact-label">Personal &amp; Campus Photos</span>
+            </div>
+            <div class="fact-item">
+              <span class="fact-number">2030</span>
+              <span class="fact-label">Expected B.Sc. Graduation</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Subtle Editorial Ribbon Divider -->
+      <div class="marquee-band" aria-hidden="true">
+        <div class="marquee-track">
+          <span>JavaScript &amp; TypeScript</span>
+          <span class="dot">·</span>
+          <span>Node.js &amp; Express.js</span>
+          <span class="dot">·</span>
+          <span>SQL, MongoDB &amp; Supabase</span>
+          <span class="dot">·</span>
+          <span>REST APIs &amp; CRUD</span>
+          <span class="dot">·</span>
+          <span>React, Leaflet &amp; OpenStreetMap</span>
+          <span class="dot">·</span>
+          <span>WebRTC &amp; Real-Time Apps</span>
+          <span class="dot">·</span>
+          <span>JavaScript &amp; TypeScript</span>
+          <span class="dot">·</span>
+          <span>Node.js &amp; Express.js</span>
+          <span class="dot">·</span>
+          <span>SQL, MongoDB &amp; Supabase</span>
+          <span class="dot">·</span>
+          <span>REST APIs &amp; CRUD</span>
+          <span class="dot">·</span>
+          <span>React, Leaflet &amp; OpenStreetMap</span>
+          <span class="dot">·</span>
+          <span>WebRTC &amp; Real-Time Apps</span>
+          <span class="dot">·</span>
+        </div>
+      </div>
+
+      <!-- SECTION 1: ABOUT, EXPERIENCE & EDUCATION -->
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-index">01. Background</p>
+            <h2 id="about-title" class="section-title">About &amp; Experience</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-prose reveal">
+              <p>
+                Computer Science undergraduate and backend developer with 5+ years of hands-on
+                software development experience, including projects and hackathons since junior
+                secondary school. I build APIs and database-backed applications using
+                JavaScript, TypeScript, Node.js, Express.js, SQL, MongoDB, and Supabase.
+              </p>
+              <p>
+                I contribute to the technical development of
+                <a
+                  href="https://mapsbyfuta.xyz"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-link"
+                  >MapsByFUTA</a
+                >, a campus navigation and discovery platform at the Federal University of
+                Technology, Akure. I care about building useful software, understanding how
+                products work, and solving problems through clear, maintainable code.
+              </p>
+
+              <dl class="quick-profile">
+                <div class="profile-row">
+                  <dt>Location</dt>
+                  <dd>Lagos, Nigeria</dd>
+                </div>
+                <div class="profile-row">
+                  <dt>Education</dt>
+                  <dd>B.Sc. Computer Science — Federal University of Technology, Akure (FUTA)</dd>
+                </div>
+                <div class="profile-row">
+                  <dt>Graduation</dt>
+                  <dd>Expected November 2030</dd>
+                </div>
+                <div class="profile-row">
+                  <dt>Email</dt>
+                  <dd>
+                    <a href="mailto:gemakinbo68@gmail.com" class="inline-link">
+                      gemakinbo68@gmail.com
+                    </a>
+                  </dd>
+                </div>
+              </dl>
+
+              <div class="sub-block">
+                <h3 class="subsection-title">Community &amp; Collaboration</h3>
+                <div class="timeline-meta">
+                  <span>MapsByFUTA</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Product Team</span>
+                </div>
+                <ul class="cv-bullets">
+                  <li>Contribute to backend work and technical decisions alongside a teammate.</li>
+                  <li>
+                    Discuss product needs with students, business owners, and other stakeholders.
+                  </li>
+                  <li>Take part in ongoing development and product improvements.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="timeline reveal">
+              <h3 class="subsection-title">Professional Experience</h3>
+
+              <article class="timeline-item">
+                <div class="timeline-meta">
+                  <span>2026 – Present</span>
+                  <span aria-hidden="true">·</span>
+                  <a
+                    href="https://mapsbyfuta.xyz"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="inline-link"
+                    >mapsbyfuta.xyz</a
+                  >
+                </div>
+                <h4 class="timeline-heading">Backend Developer &amp; Technical Builder</h4>
+                <p class="timeline-org">MapsByFUTA</p>
+                <ul class="cv-bullets">
+                  <li>
+                    Work on the backend and technical development of MapsByFUTA, a campus
+                    navigation and discovery platform for the Federal University of Technology,
+                    Akure.
+                  </li>
+                  <li>
+                    Contribute to technical decisions and the way the product’s services and data
+                    are organised as the platform develops.
+                  </li>
+                  <li>
+                    Work with the team to improve the platform and make it easier for students and
+                    visitors to find places around campus.
+                  </li>
+                  <li>
+                    Take part in discussions with users and local stakeholders to understand what
+                    information and features are useful.
+                  </li>
+                </ul>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-meta">
+                  <span>2025 – Present</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Independent Projects</span>
+                </div>
+                <h4 class="timeline-heading">Personal Projects &amp; Product Development</h4>
+                <p class="timeline-org">Independent</p>
+                <ul class="cv-bullets">
+                  <li>
+                    Build and test small web applications to explore product ideas and strengthen
+                    practical software development skills.
+                  </li>
+                  <li>
+                    Work across APIs, databases, and application features, including experiments
+                    with AI-assisted email and real-time messaging.
+                  </li>
+                  <li>
+                    Learn through building, debugging, and improving projects as new requirements
+                    and technical challenges arise.
+                  </li>
+                </ul>
+              </article>
+
+              <article class="timeline-item">
+                <div class="timeline-meta">
+                  <span>Akure, Ondo State</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Expected Nov 2030</span>
+                </div>
+                <h4 class="timeline-heading">B.Sc. Computer Science</h4>
+                <p class="timeline-org">Federal University of Technology, Akure (FUTA)</p>
+                <p class="timeline-body">
+                  Undergraduate studies in computer science alongside active product building and
+                  campus collaboration.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: TECHNICAL SKILLS & STRENGTHS -->
+      <section class="section section-alt" id="skills" aria-labelledby="skills-title">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-index">02. Capabilities</p>
+            <h2 id="skills-title" class="section-title">Technical Skills &amp; Strengths</h2>
+            <p class="section-subtitle">
+              Tools, languages, and engineering practices I work with across backend services,
+              databases, and web interfaces.
+            </p>
+          </div>
+
+          <div class="skills-grid-cv">
+            <div class="skill-group reveal">
+              <h3 class="skill-group-title">Programming Languages</h3>
+              <p class="toolkit-copy">JavaScript · TypeScript · SQL</p>
+            </div>
+
+            <div class="skill-group reveal">
+              <h3 class="skill-group-title">Backend Development</h3>
+              <p class="toolkit-copy">Node.js · Express.js · REST APIs · CRUD operations</p>
+            </div>
+
+            <div class="skill-group reveal">
+              <h3 class="skill-group-title">Databases &amp; Services</h3>
+              <p class="toolkit-copy">Supabase · MongoDB · Relational database concepts</p>
+            </div>
+
+            <div class="skill-group reveal">
+              <h3 class="skill-group-title">Frontend &amp; Mapping</h3>
+              <p class="toolkit-copy">React · HTML · CSS · Leaflet · OpenStreetMap</p>
+            </div>
+
+            <div class="skill-group skill-group-wide reveal">
+              <h3 class="skill-group-title">Development Practices</h3>
+              <p class="toolkit-copy">
+                Authentication · Input validation · Error handling · API testing · Debugging
+              </p>
+            </div>
+          </div>
+
+          <div class="strengths-panel reveal">
+            <h3 class="subsection-title">Additional Strengths</h3>
+            <ul class="strengths-list">
+              <li>
+                Practical problem-solving and willingness to work through unfamiliar technical
+                challenges.
+              </li>
+              <li>Ability to learn new tools and technologies through hands-on development.</li>
+              <li>Interest in how software products are designed, built, and improved.</li>
+              <li>
+                Comfortable working with others and discussing technical and product decisions.
+              </li>
+              <li>
+                Curiosity about backend systems, application data, and real-world product
+                development.
+              </li>
+              <li>Care about writing clear, maintainable code and making useful things work well.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: SELECTED PROJECTS (Exact projects from CV) -->
+      <section class="section" id="projects" aria-labelledby="projects-title">
+        <div class="container">
+          <div class="section-header-row reveal">
+            <div class="section-header compact">
+              <p class="section-index">03. Selected Projects</p>
+              <h2 id="projects-title" class="section-title">Things I’ve Built</h2>
+            </div>
+
+            <div class="filter-tabs" role="tablist" aria-label="Filter projects by category">
+              <button
+                type="button"
+                class="filter-tab is-active"
+                role="tab"
+                aria-selected="true"
+                data-filter="all"
+              >
+                All
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                role="tab"
+                aria-selected="false"
+                data-filter="mapping"
+              >
+                Mapping
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                role="tab"
+                aria-selected="false"
+                data-filter="realtime"
+              >
+                Real-Time
+              </button>
+              <button
+                type="button"
+                class="filter-tab"
+                role="tab"
+                aria-selected="false"
+                data-filter="ai"
+              >
+                AI &amp; Backend
+              </button>
+            </div>
+          </div>
+
+          <div class="projects-grid" id="projectsGrid">
+            <!-- Project 1: MapsByFUTA -->
+            <article class="project-card reveal" data-category="mapping">
+              <div class="project-visual" aria-hidden="true">
+                <svg viewBox="0 0 480 300" class="project-svg" fill="none">
+                  <rect x="44" y="30" width="392" height="240" rx="14" class="svg-surface" />
+                  <path
+                    d="M44 106 L164 84 L290 132 L436 92"
+                    stroke-width="2"
+                    class="svg-hairline-stroke"
+                  />
+                  <path
+                    d="M118 30 L152 270"
+                    stroke-width="2"
+                    class="svg-hairline-stroke"
+                  />
+                  <path
+                    d="M312 30 L268 270"
+                    stroke-width="2"
+                    class="svg-hairline-stroke"
+                  />
+                  <path
+                    d="M44 214 L224 176 L436 228"
+                    stroke-width="2"
+                    class="svg-hairline-stroke"
+                  />
+                  <path
+                    d="M150 202 C188 158, 224 178, 272 134 C296 112, 326 114, 344 100"
+                    stroke="currentColor"
+                    stroke-width="3.5"
+                    stroke-linecap="round"
+                    stroke-dasharray="6 6"
+                    class="svg-accent-stroke"
+                  />
+                  <circle cx="150" cy="202" r="7" class="svg-ink" />
+                  <circle cx="272" cy="134" r="14" class="svg-accent" opacity="0.2" />
+                  <circle cx="272" cy="134" r="7" class="svg-accent" />
+                  <rect x="64" y="50" width="136" height="44" rx="8" class="svg-card-alt" />
+                  <rect x="78" y="62" width="76" height="9" rx="3" class="svg-ink" />
+                  <rect x="78" y="78" width="106" height="6" rx="2" class="svg-muted" />
+                  <rect x="312" y="182" width="104" height="64" rx="8" class="svg-card-alt" />
+                  <rect x="326" y="196" width="60" height="8" rx="3" class="svg-ink" />
+                  <rect x="326" y="212" width="74" height="6" rx="2" class="svg-muted" />
+                  <rect x="326" y="224" width="46" height="8" rx="3" class="svg-accent" />
+                </svg>
+              </div>
+              <div class="project-content">
+                <p class="project-meta">
+                  <span>Mapping</span>
+                  <span aria-hidden="true">·</span>
+                  <span>React, OpenStreetMap, Leaflet &amp; Supabase</span>
+                  <span aria-hidden="true">·</span>
+                  <span>2026 – Present</span>
+                </p>
+                <h3 class="project-title">MapsByFUTA</h3>
+                <p class="project-desc">
+                  Campus navigation and local discovery platform for the Federal University of
+                  Technology, Akure—helping students and visitors find places across campus.
+                </p>
+                <div class="project-footer">
+                  <button
+                    type="button"
+                    class="text-link project-detail-btn"
+                    data-project="mapsbyfuta"
+                  >
+                    Read details
+                  </button>
+                  <a
+                    href="https://mapsbyfuta.xyz"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="text-link"
+                  >
+                    Visit mapsbyfuta.xyz
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 2: MailGPT -->
+            <article class="project-card reveal" data-category="ai">
+              <div class="project-visual" aria-hidden="true">
+                <svg viewBox="0 0 480 300" class="project-svg" fill="none">
+                  <rect x="58" y="40" width="364" height="220" rx="14" class="svg-surface" />
+                  <rect x="58" y="40" width="364" height="36" rx="14" class="svg-chrome" />
+                  <rect x="58" y="62" width="364" height="14" class="svg-chrome" />
+                  <rect x="82" y="53" width="90" height="10" rx="3" class="svg-ink" />
+                  <rect x="82" y="96" width="316" height="24" rx="5" class="svg-card-alt" />
+                  <rect x="94" y="104" width="128" height="8" rx="3" class="svg-muted" />
+                  <rect x="82" y="132" width="286" height="10" rx="3" class="svg-muted" />
+                  <rect x="82" y="150" width="316" height="10" rx="3" class="svg-muted" />
+                  <rect x="82" y="168" width="248" height="10" rx="3" class="svg-muted" />
+                  <rect x="82" y="200" width="110" height="34" rx="7" class="svg-accent" />
+                  <rect x="104" y="213" width="66" height="8" rx="2" class="svg-on-accent" />
+                  <rect x="206" y="200" width="84" height="34" rx="7" class="svg-card-alt" />
+                </svg>
+              </div>
+              <div class="project-content">
+                <p class="project-meta">
+                  <span>AI &amp; Backend</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Prototype</span>
+                  <span aria-hidden="true">·</span>
+                  <span>2025 – Present</span>
+                </p>
+                <h3 class="project-title">MailGPT</h3>
+                <p class="project-desc">
+                  An AI-assisted mailing prototype exploring API-backed drafting and practical
+                  email workflows through hands-on experimentation.
+                </p>
+                <div class="project-footer">
+                  <button
+                    type="button"
+                    class="text-link project-detail-btn"
+                    data-project="mailgpt"
+                  >
+                    Read details
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 3: Click-n-Send -->
+            <article class="project-card reveal" data-category="realtime">
+              <div class="project-visual" aria-hidden="true">
+                <svg viewBox="0 0 480 300" class="project-svg" fill="none">
+                  <rect x="102" y="32" width="276" height="236" rx="16" class="svg-surface" />
+                  <rect x="126" y="58" width="144" height="34" rx="10" class="svg-card-alt" />
+                  <rect x="140" y="71" width="96" height="8" rx="3" class="svg-muted" />
+                  <rect x="206" y="106" width="148" height="34" rx="10" class="svg-accent" />
+                  <rect x="220" y="119" width="108" height="8" rx="3" class="svg-on-accent" />
+                  <rect x="126" y="154" width="170" height="34" rx="10" class="svg-card-alt" />
+                  <rect x="140" y="167" width="124" height="8" rx="3" class="svg-muted" />
+                  <rect x="126" y="210" width="184" height="34" rx="8" class="svg-card-alt" />
+                  <rect x="320" y="210" width="34" height="34" rx="8" class="svg-accent" />
+                  <path
+                    d="M331 227 L343 221 L338 233 Z"
+                    class="svg-on-accent"
+                  />
+                </svg>
+              </div>
+              <div class="project-content">
+                <p class="project-meta">
+                  <span>Real-Time</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Messaging Experiment</span>
+                  <span aria-hidden="true">·</span>
+                  <span>2025 – Present</span>
+                </p>
+                <h3 class="project-title">Click-n-Send</h3>
+                <p class="project-desc">
+                  A real-time messaging experiment built to explore instant message handling,
+                  backend event flows, and snappy delivery in the browser.
+                </p>
+                <div class="project-footer">
+                  <button
+                    type="button"
+                    class="text-link project-detail-btn"
+                    data-project="clicknsend"
+                  >
+                    Read details
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project 4: Sweeger -->
+            <article class="project-card reveal" data-category="realtime">
+              <div class="project-visual" aria-hidden="true">
+                <svg viewBox="0 0 480 300" class="project-svg" fill="none">
+                  <rect x="52" y="42" width="272" height="176" rx="12" class="svg-surface" />
+                  <polygon points="172,108 172,152 210,130" class="svg-accent" />
+                  <rect x="74" y="190" width="228" height="6" rx="3" class="svg-hairline" />
+                  <rect x="74" y="190" width="112" height="6" rx="3" class="svg-accent" />
+                  <rect x="340" y="42" width="88" height="82" rx="10" class="svg-card-alt" />
+                  <circle cx="384" cy="76" r="14" class="svg-muted" />
+                  <rect x="340" y="136" width="88" height="82" rx="10" class="svg-card-alt" />
+                  <circle cx="384" cy="170" r="14" class="svg-muted" />
+                  <rect x="52" y="234" width="376" height="24" rx="8" class="svg-card-alt" />
+                  <rect x="70" y="242" width="132" height="8" rx="3" class="svg-muted" />
+                </svg>
+              </div>
+              <div class="project-content">
+                <p class="project-meta">
+                  <span>Real-Time</span>
+                  <span aria-hidden="true">·</span>
+                  <span>WebRTC Watch-Together App</span>
+                  <span aria-hidden="true">·</span>
+                  <span>2025 – Present</span>
+                </p>
+                <h3 class="project-title">Sweeger</h3>
+                <p class="project-desc">
+                  A watch-together application powered by WebRTC for peer-to-peer real-time
+                  synchronization and shared viewing sessions.
+                </p>
+                <div class="project-footer">
+                  <button
+                    type="button"
+                    class="text-link project-detail-btn"
+                    data-project="sweeger"
+                  >
+                    Read details
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: PHOTO GALLERY (All 8 Uploaded Photos) -->
+      <section class="section section-alt" id="gallery" aria-labelledby="gallery-title">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-index">04. People &amp; Moments</p>
+            <h2 id="gallery-title" class="section-title">Life With Friends &amp; Campus Days</h2>
+            <p class="section-subtitle">
+              Eight personal snapshots from school days, campus life, and time with friends. Click
+              any photo to open the fullscreen viewer.
+            </p>
+          </div>
+
+          <div class="gallery-grid" id="galleryGrid">
+            <!-- Photo 1 (Also Home Image) -->
+            <button
+              type="button"
+              class="gallery-card reveal"
+              data-photo-index="0"
+              aria-label="Open photo 1: Matriculation Day Portrait"
+            >
+              <div class="gallery-frame aspect-portrait">
+                <img
+                  src="./assets/aistudio/Screenshot_20261230_091718_Gallery_f2e2563b.jpg"
+                  alt="Gem Akinbo wearing a blue denim overshirt and holding a royal blue academic gown outdoors"
+                  class="photo-crop crop-hero"
+                  loading="lazy"
+                />
+              </div>
+              <div class="gallery-caption">
+                <span class="gallery-index">01</span>
+                <span class="gallery-title">Matriculation Day Portrait</span>
+              </div>
+            </button>
+
+            <!-- Photo 2 -->
+            <button
+              type="button"
+              class="gallery-card reveal"
+              data-photo-index="1"
+              aria-label="Open photo 2: Squad Photo Outdoors"
+            >
+              <div class="gallery-frame aspect-portrait">
+                <img
+                  src="./assets/aistudio/Screenshot_20261230_091643_Gallery_6e0c5e6d.jpg"
+                  alt="Group photo outdoors with friends standing together, one friend giving thumbs up"
+                  class="photo-crop crop-group-1"
+                  loading="lazy"
+                />
+              </div>
+              <div class="gallery-caption">
+                <span class="gallery-index">02</span>
+                <span class="gallery-title">Squad Photo Outdoors</span>
+              </div>
+            </button>
+
+            <!-- Photo 3 -->
+            <button
+              type="button"
+              class="gallery-card reveal"
+              data-photo-index="2"
+              aria-label="Open photo 3: Class of 2023 Throwback"
+            >
+              <div class="gallery-frame aspect-portrait">
+                <img
+                  src="./assets/aistudio/Screenshot_20261230_091420_GitHub_3b4caf1b.jpg"
+                  alt="Retro dated school hallway group photo in checkered shirts and purple uniforms"
+                  class="photo-crop crop-retro"
+                  loading="lazy"
+                />
+              </div>
+              <div class="gallery-caption">
+                <span class="gallery-index">03</span>
+                <span class="gallery-title">Class of 2023 Throwback</span>
+              </div>
+            </button>
+
+            <!-- Photo 4 -->
+            <button
+              type="button"
+              class="gallery-card reveal"
+              data-photo-index="3"
+              aria-label="Open photo 4: Hanging Out After Class"
+            >
+              <div class="gallery-frame aspect-portrait">
+                <img
+                  src="./assets/aistudio/Screenshot_20261230_091627_Gallery_3fe87fd1.jpg"
+                  alt="Second group photo with friends outdoors holding folders"
+                  class="photo-crop crop-group-2"
+                  loading="lazy"
+                />
+              </div>
+              <div class="gallery-caption">
+                <span class="gallery-index">04</span>
+                <span class="gallery-title">Hanging Out After Class</span>
+              </div>
+            </button>
+
+            <!-- Photo 5 (Wider landscape image spans 2 cols on desktop) -->
+            <button
+              type="button"
+              class="gallery-card gallery-card-wide reveal"
+              data-photo-index="6"
+              aria-label="Open photo 5: Street Selfie With the Crew"
+            >
+              <div class="gallery-frame aspect-wide">
+                <img
+                  src="./assets/aistudio/Screenshot_20261230_091658_Gallery_91f49ef3.jpg"
+                  alt="Candid street selfie with three friends smiling outdoors"
+                  class="photo-crop crop-wide"
+                  loading="lazy"
+                />
+              </div>
+              <div class="gallery-caption">
+                <span class="gallery-index">05</span>
+                <span class="gallery-title">Street Selfie With the Crew</span>
+              </div>
+            </button>
+
+            <!-- Photo 6 -->
+            <button
+              type="button"
+              class="gallery-card reveal"
+              data-photo-index="4"
+              aria-label="Open photo 6: Walking Across Campus"
+            >
+              <div class="gallery-frame aspect-portrait">
+                <img
+                  src="./assets/aistudio/Screenshot_20261230_091755_Gallery_4b7de98b.jpg"
+                  alt="Outdoor campus walk selfie along a red-earth path with trees"
+                  class="photo-crop crop-walk"
+                  loading="lazy"
+                />
+              </div>
+              <div class="gallery-caption">
+                <span class="gallery-index">06</span>
+                <span class="gallery-title">Walking Across Campus</span>
+              </div>
+            </button>
+
+            <!-- Photo 7 -->
+            <button
+              type="button"
+              class="gallery-card reveal"
+              data-photo-index="5"
+              aria-label="Open photo 7: Mirror Snapshot With a Friend"
+            >
+              <div class="gallery-frame aspect-portrait">
+                <img
+                  src="./assets/aistudio/Screenshot_20261230_091802_Gallery_9b467f49.jpg"
+                  alt="Mirror selfie with a friend inside wearing a blue polo shirt"
+                  class="photo-crop crop-mirror"
+                  loading="lazy"
+                />
+              </div>
+              <div class="gallery-caption">
+                <span class="gallery-index">07</span>
+                <span class="gallery-title">Mirror Snapshot With a Friend</span>
+              </div>
+            </button>
+
+            <!-- Photo 8 -->
+            <button
+              type="button"
+              class="gallery-card reveal"
+              data-photo-index="7"
+              aria-label="Open photo 8: Matriculation Day Laughs"
+            >
+              <div class="gallery-frame aspect-portrait">
+                <img
+                  src="./assets/aistudio/Screenshot_20261230_091956_Gallery_a742bea8.jpg"
+                  alt="Fun matriculation day selfie on campus lawn with dizzy emoji stickers"
+                  class="photo-crop crop-emoji"
+                  loading="lazy"
+                />
+              </div>
+              <div class="gallery-caption">
+                <span class="gallery-index">08</span>
+                <span class="gallery-title">Matriculation Day Laughs</span>
+              </div>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: CONTACT -->
+      <section class="section" id="contact" aria-labelledby="contact-title">
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-info reveal">
+              <p class="section-index">05. Get in Touch</p>
+              <h2 id="contact-title" class="section-title">Let’s build something useful.</h2>
+              <p class="contact-lead">
+                Reach out about backend engineering, mobile development trainee roles,
+                MapsByFUTA, or collaborating on software projects.
+              </p>
+
+              <div class="contact-details">
+                <div class="contact-row">
+                  <span class="contact-label">Email</span>
+                  <div class="contact-value-wrap">
+                    <a href="mailto:gemakinbo68@gmail.com" class="contact-value" id="emailValue">
+                      gemakinbo68@gmail.com
+                    </a>
+                    <button type="button" class="btn btn-outline btn-xs" id="copyEmailBtn">
+                      Copy
+                    </button>
+                  </div>
+                </div>
+                <div class="contact-row">
+                  <span class="contact-label">Role</span>
+                  <span class="contact-value">Backend Developer | Software Engineer</span>
+                </div>
+                <div class="contact-row">
+                  <span class="contact-label">Location</span>
+                  <span class="contact-value">Lagos, Nigeria · Studying in Akure, Ondo State</span>
+                </div>
+                <div class="contact-row">
+                  <span class="contact-label">CV</span>
+                  <div class="contact-value-wrap">
+                    <a
+                      href="./assets/aistudio/Gem_Akinbo_CV__2__88bd92ef.pdf"
+                      download="Gem_Akinbo_CV.pdf"
+                      class="text-link"
+                    >
+                      Download Gem_Akinbo_CV.pdf
+                    </a>
+                  </div>
+                </div>
+              </div>
+
+              <div class="contact-links">
+                <a
+                  href="https://github.com/G24-gem"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link"
+                >
+                  GitHub
+                </a>
+                <span aria-hidden="true">·</span>
+                <a
+                  href="https://www.linkedin.com/in/gem-akinbo-0aa166359/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link"
+                >
+                  LinkedIn
+                </a>
+                <span aria-hidden="true">·</span>
+                <a
+                  href="https://x.com/Gem_Akinbo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link"
+                >
+                  X
+                </a>
+                <span aria-hidden="true">·</span>
+                <a
+                  href="https://gembuilds.ai.studio"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-link"
+                >
+                  gembuilds.ai.studio
+                </a>
+              </div>
+            </div>
+
+            <form class="contact-form reveal" id="contactForm" novalidate>
+              <div class="form-group">
+                <label for="senderName">Your Name</label>
+                <input
+                  type="text"
+                  id="senderName"
+                  name="name"
+                  placeholder="Enter your name"
+                  autocomplete="name"
+                  required
+                />
+                <span class="field-error" id="nameError" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="senderEmail">Email Address</label>
+                <input
+                  type="email"
+                  id="senderEmail"
+                  name="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                />
+                <span class="field-error" id="emailError" aria-live="polite"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="senderSubject">Subject</label>
+                <input
+                  type="text"
+                  id="senderSubject"
+                  name="subject"
+                  placeholder="Opportunity or collaboration"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="senderMessage">Message</label>
+                <textarea
+                  id="senderMessage"
+                  name="message"
+                  rows="4"
+                  placeholder="Tell me a little about the role, project, or feedback..."
+                  required
+                ></textarea>
+                <span class="field-error" id="messageError" aria-live="polite"></span>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+              </div>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p class="footer-copy">
+          © <span id="currentYear">2026</span> Gem Akinbo. Built with HTML, CSS &amp; JavaScript.
+        </p>
+        <div class="footer-links">
+          <a href="#home">Top</a>
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#gallery">Gallery</a>
+          <a href="https://github.com/G24-gem" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <button type="button" class="text-btn theme-toggle-btn">
+            <span class="theme-label">Dark Mode</span>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Back to Top Floating Button -->
+    <button
+      type="button"
+      class="back-to-top"
+      id="backToTop"
+      aria-label="Back to top"
+      hidden
+    >
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 19V5" />
+        <path d="m5 12 7-7 7 7" />
+      </svg>
+    </button>
+
+    <!-- FULLSCREEN PHOTO LIGHTBOX -->
+    <div
+      class="lightbox"
+      id="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightboxTitle"
+      hidden
+    >
+      <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+      <div class="lightbox-content">
+        <div class="lightbox-topbar">
+          <span class="lightbox-counter" id="lightboxCounter">01 / 08</span>
+          <button
+            type="button"
+            class="lightbox-close"
+            id="lightboxClose"
+            aria-label="Close photo viewer"
+          >
+            Close (Esc)
+          </button>
+        </div>
+
+        <div class="lightbox-stage">
+          <button
+            type="button"
+            class="lightbox-nav lightbox-prev"
+            id="lightboxPrev"
+            aria-label="Previous photo"
+          >
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m15 18-6-6 6-6" />
+            </svg>
+          </button>
+
+          <figure class="lightbox-figure">
+            <div class="lightbox-image-clip">
+              <img id="lightboxImage" src="" alt="" />
+            </div>
+            <figcaption class="lightbox-caption">
+              <h3 id="lightboxTitle"></h3>
+              <p id="lightboxDescription"></p>
+            </figcaption>
+          </figure>
+
+          <button
+            type="button"
+            class="lightbox-nav lightbox-next"
+            id="lightboxNext"
+            aria-label="Next photo"
+          >
+            <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m9 18 6-6-6-6" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- PROJECT DETAILS MODAL -->
+    <div
+      class="modal"
+      id="projectModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="projectModalTitle"
+      hidden
+    >
+      <div class="modal-backdrop" id="projectModalBackdrop"></div>
+      <div class="modal-panel">
+        <div class="modal-header">
+          <p class="modal-kicker" id="projectModalMeta"></p>
+          <button
+            type="button"
+            class="modal-close"
+            id="projectModalClose"
+            aria-label="Close project details"
+          >
+            Close
+          </button>
+        </div>
+        <h3 class="modal-title" id="projectModalTitle"></h3>
+        <p class="modal-summary" id="projectModalSummary"></p>
+        <div class="modal-section">
+          <h4>Highlights</h4>
+          <ul class="modal-list" id="projectModalPoints"></ul>
+        </div>
+        <div class="modal-footer">
+          <span class="modal-stack" id="projectModalStack"></span>
+          <a
+            href="#contact"
+            class="btn btn-primary btn-sm"
+            id="projectModalCta"
+          >
+            Get in touch
+          </a>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
